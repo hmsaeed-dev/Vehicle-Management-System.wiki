@@ -2,8 +2,8 @@
 
 * **[[Home]]**
 * 🚀 **[[Getting Started]]**
-* 👥 **User Guide**
-  * **[[Customer User Guide]]**
+* 👥 **Guide**
+  * **[[User Guide]]**
   * **[[Admin Guide]]**
 * 🛡️ **Specifications**
   * **[[Input Validation Rules]]**
