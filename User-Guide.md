@@ -1,4 +1,4 @@
-# Customer User Guide
+# User Guide
 
 Once authenticated as a customer, the console switches to the **Customer Dashboard**. Below are the step-by-step instructions for primary consumer tasks.
 
