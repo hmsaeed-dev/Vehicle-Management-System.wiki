@@ -2,7 +2,7 @@
 
 * **[[Home]]**
 * 🚀 **[[Getting Started]]**
-* 👥 **User Guides**
+* 👥 **User Guide**
   * **[[Customer User Guide]]**
   * **[[Admin Guide]]**
 * 🛡️ **Specifications**
