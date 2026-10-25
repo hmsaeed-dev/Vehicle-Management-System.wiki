@@ -1,9 +1,13 @@
 ### 📖 VMS Documentation
 
-* **[[Home]]**
+* 🏠 **[[Home]]**
 * 🚀 **[[Getting Started]]**
-* 👥 **Guide**
-  * **[[User Guide]]**
-  * **[[Admin Guide]]**
-* 🛡️ **Specifications**
-  * **[[Input Validation Rules]]**
+
+### 📐 System Blueprints
+* 🏛️ **[[Architecture & OOP Design|Architecture-&-OOP-Design]]**
+* 💾 **[[Data Persistence & Schemas|Data-Persistence-&-Serialization]]**
+* 🛡️ **[[Input Validation Rules|Input-Validation-Rules]]**
+
+### 👥 User Guides
+* 👤 **[[Customer Dashboard Guide|Customer-User-Guide]]**
+* ⚙️ **[[Admin Control Panel|Admin-Guide]]**
